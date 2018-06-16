@@ -3,4 +3,3 @@ Desarrollado por Aykaz Esayan y Sebastián Oleaga Quintas en su Trabajo de Fin d
 
 Existirá link con una imagen de Ubuntu (Linux) el cual contendrá tanto el plugin del profesor como el del alumno configurados en dos Eclipses diferentes con la finalidad de poder probarlos. Este sistema operativo incluirá una archivo de texto con instrucciones de uso. 
 El enlace estará disponible próximamente, debido a complicaciones en la configuración de la imagen de Ubuntu.
-https://drive.google.com/open?id=1mFZ2eyagLEYmmxsPR13TwQVUE15Kq4Sj
