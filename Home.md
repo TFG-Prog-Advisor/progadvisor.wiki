@@ -6,7 +6,7 @@ Ya está disponible el enlace: https://drive.google.com/file/d/1mFZ2eyagLEYmmxsP
 
 <br>
 Usuario Ubuntu: progadvisor <br>
-Contraseña Ubuntu: ProgAdvisor <br>
+Contraseña Ubuntu: ProgAdvisor <br><br>
 
 
 Disculpen las molestias.
